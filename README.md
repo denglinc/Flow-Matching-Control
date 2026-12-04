@@ -2,11 +2,9 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Paper](https://img.shields.io/badge/Paper-PDF-b31b1b.svg)](https://denglinc.github.io/assets/pdf/cheng2026coupling_flow_matching.pdf)
-[![IROS 2026 Workshop](https://img.shields.io/badge/IROS%202026-CompRobotis%20Workshop-0e8a6d.svg)](https://compositional-robotics.github.io/)
 [![CI](https://github.com/denglinc/Flow-Matching-Control/actions/workflows/ci.yml/badge.svg)](https://github.com/denglinc/Flow-Matching-Control/actions/workflows/ci.yml)
 
-Official implementation of **Coupling Flow Matching Policy to Receding-Horizon Control through Time-to-Execution**
-(Denglin Cheng and Yanran Ding, Department of Robotics, University of Michigan).
+Official implementation of **Coupling Flow Matching Policy to Receding-Horizon Control through Time-to-Execution** ([IROS 2026 Workshop](https://compositional-robotics.github.io/)).
 
 ![Coupled Horizon Schedules](assets/coupled_schedules.png)
 
