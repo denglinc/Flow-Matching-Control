@@ -1,0 +1,22 @@
+# Python & tooling
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.ruff_cache/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# OS & editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Runtime artifacts
+results/
+results-smoke/
+checkpoints/*.train.json
+.env

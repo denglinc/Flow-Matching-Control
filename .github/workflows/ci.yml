@@ -1,0 +1,39 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  pymunk:
+    name: Pymunk-Gym-PushT (ruff + 73 checks)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: Pymunk-Gym-PushT
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+          cache-dependency-glob: "Pymunk-Gym-PushT/uv.lock"
+      - run: uv sync --frozen
+      - run: uv run ruff check src
+      - run: uv run python -m pusht_flow.checks
+
+  drake:
+    name: Drake-Hydroelastic-PushT (ruff + 105 checks)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: Drake-Hydroelastic-PushT
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+          cache-dependency-glob: "Drake-Hydroelastic-PushT/uv.lock"
+      - run: uv sync --frozen
+      - run: uv run ruff check src
+      - run: uv run python -m pusht_drake.checks
